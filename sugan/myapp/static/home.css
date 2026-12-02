@@ -1,0 +1,81 @@
+.header
+{
+    display: flex;
+    border: 1px;
+    padding: 9.5px;
+    background-color: gray;
+    position: fixed;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    justify-content: space-evenly;
+}
+
+a
+{
+    text-decoration: none;
+    color: aquamarine;
+}
+
+.head-child1,.head-child2,
+.head-child3,.head-child4
+{
+    background-color: beige;
+    
+}
+
+body
+{
+    background-color: rgb(15, 201, 243);
+    padding-top: 100px;
+}
+
+.font-child1
+{
+    font-size: 25px;
+    color: purple;
+    text-align: center;
+}
+
+.font-child2
+{
+    text-align: center;
+    color: aliceblue;
+}
+
+
+
+.parent-image
+{
+    display: flex;
+    justify-content: center;
+}
+
+.image-child1,.image-child2
+{
+    width: 56%;
+    height: 300px;
+    margin: 10px;
+    
+    
+}
+
+img
+{
+    width: 100%;
+    height: 100%;
+}
+
+footer
+{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: aquamarine;
+    color: blueviolet;
+    text-align: center;
+    padding: 9.5px;
+}

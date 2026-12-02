@@ -1,0 +1,81 @@
+
+.header
+    {
+        display: flex;
+        border: 1px;
+        padding: 9.5px;
+        background-color: gray;
+        position: fixed;
+        width: 100%;
+        top:0%;
+        left:0%;
+        right:0%;
+        justify-content: space-evenly;
+    }
+    a
+    {
+        text-decoration: none;
+        color: aquamarine;
+    }
+    .head-child1,.head-child2,
+    .head-child3,.head-child4
+    {
+        background-color: beige;
+    }
+    
+    footer
+    {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        background-color:rgb(98,78,98);
+        color: silver;
+        text-align: center;
+        padding: 9.5px;
+    }
+    body
+    {
+        background-color: rgb(5, 215, 238);
+        padding-top: 100px;
+        
+    }
+    .font1
+    {
+        font-size: 22px;
+        text-align: center;
+    }
+    .parent-card
+    {
+        display: flex;
+        justify-content: center;
+        background-color: rgb(10,250,221);
+        border-radius: 20px;
+    }
+    .card1,.card2,.card3,.card4,
+    .card5,.card6,.card7,.card8
+    {
+        margin: 10px;
+        display: flex;
+        flex-direction: column;
+        border: 2px solid aquamarine;
+        background-color: blueviolet;
+        border-radius: 50px;
+        padding: 9.5px;
+        text-align: center;
+        padding-bottom: 0%;
+    }
+    img
+     {
+        width: 100%;
+        height: 100%;
+        border-radius: 40px;
+     }
+     .card1-child1,.card2-child1,.card3-child1,.card4-child1,
+     .card5-child1,.card6-child1,.card7-child1,.card8-child1
+     {
+        width: 100%;
+        height: 50%;
+        border-radius: 10px;
+     }
